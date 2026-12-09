@@ -1,20 +1,20 @@
 {
-  "name": "leanclient",
-  "package": "leanclient",
-  "version": "1.0.0",
-  "title": "مكتبة leanclient — مكتبة leanclient للغة APL للغة APL",
-  "description": "مكتبة leanclient للغة APL. كلمات عربية للغة APL تلف حزمة leanclient.",
-  "entry": "leanclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "leanclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "leanclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-leanclient"
+ "name": "leanclient",
+ "package": "leanclient",
+ "version": "1.0.0",
+ "title": "مكتبة leanclient للغة APL",
+ "description": "مكتبة leanclient للغة APL. كلمات عربية للغة APL تلف حزمة leanclient.",
+ "entry": "leanclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "leanclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "leanclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-leanclient"
 }
